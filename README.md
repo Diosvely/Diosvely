@@ -22,7 +22,7 @@ ERP de práctica para la contabilidad española, construido con las reglas de co
 ## Otros proyectos
 
 - **[Presupuesto familiar 50/30/20](https://github.com/Diosvely/Finanzas-Personales-50-30-20):** de Excel a un modelo analítico con esquema en estrella, Power Query, medidas DAX, plan frente a real y conexión con IA mediante MCP.
-- **[Proyecto Fabric](https://github.com/Diosvely/Proyecto-Fabric):** Un Proyecto que me ayudo aprobar la certificación DP600
+- **[Proyecto Fabric](https://github.com/Diosvely/Proyecto-Fabric):** Proyecto Fabric: proyecto práctico con el que preparé la certificación DP-600 de Microsoft Fabric.
 
 ## Mi experiencia, en breve
 
