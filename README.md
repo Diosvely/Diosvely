@@ -1,64 +1,47 @@
-# 👋 Hola, soy Diosvely Pérez Arteaga
+# Diosvely Pérez Arteaga
 
-**Analytics Engineer | Microsoft Fabric · Power BI · SQL**
+**Controller · Costes y control de gestión · Contabilidad española · Power BI · Fabric · SQL**
 
-Economista con 16 años dirigiendo la economía de plantas industriales
-—costes de producción, cierres mensuales, presupuestos y análisis de
-desviaciones— que hoy construye soluciones de datos de extremo a extremo.
+Más de 15 años en costes industriales y control de gestión. Hoy me actualizo en contabilidad española construyendo **MiniERP** en público, y aplico los datos (SQL, Power BI, Fabric) a problemas reales de negocio: primero el problema, después la herramienta.
 
-Mi diferencial no es la herramienta: es que **entiendo el negocio que
-hay detrás del dato**. Vengo de cerrar cuentas y calcular escandallos,
-así que sé qué preguntas tiene que responder un modelo antes de construirlo.
-
-> **Problema real primero, herramienta después.**
+> Aprende · Analiza · Aporta
 
 ---
 
-## 🧠 De dónde vengo
+## Proyecto principal: MiniERP
 
-Cuando el sistema de costes de mi grupo industrial (24 centros) se quedó
-sin soporte, no esperé a que lo arreglaran: hice **ingeniería inversa del
-ERP VERSAT**, aprendí SQL, reconstruí el sistema con procedimientos
-almacenados y lo desplegué en el resto de plantas. Después diseñé un
-sistema de control diario de producción que fue **premiado como innovación**.
+ERP de práctica para la contabilidad española, construido con las reglas de control interno que apliqué durante 15 años.
 
-Esa es mi forma de trabajar, y es lo que traigo a los datos.
+- Libro diario con reglas de ERP real: contraasientos, numeración sin huecos, periodos cerrados.
+- IVA e IGIC con libros registro y control de lo declarado frente a lo contabilizado.
+- Importación de diarios: balance, pérdidas y ganancias, flujos de efectivo, ratios y comprobaciones de auditor.
+- Tutor de asientos con IA: la IA propone, la persona revisa y decide.
 
-- 🎓 Licenciado en Economía — título homologado en España
-- 📜 Microsoft Certified: **DP-600** (Fabric Analytics Engineer) y **PL-300** (Power BI)
+🌐 [Demo](https://minierp-6ty.pages.dev/?demo) · 💻 [Repositorio](https://github.com/Diosvely/MiniERP) · 🎥 [Presentación en YouTube](https://youtu.be/PGIXVTGiy8w)
 
----
+## Otros proyectos
 
-## 🛠️ Stack
+- **[Presupuesto familiar 50/30/20](https://github.com/Diosvely/Finanzas-Personales-50-30-20):** de Excel a un modelo analítico con esquema en estrella, Power Query, medidas DAX, plan frente a real y conexión con IA mediante MCP.
+- **[Proyecto Fabric](https://github.com/Diosvely/Proyecto-Fabric):** Un Proyecto que me ayudo aprobar la certificación DP600
 
-`Microsoft Fabric` · `SQL Server` · `Power BI / DAX` · `Power Query`
-`Power Pivot` · `Python` · `VBA` · `Git`
+## Mi experiencia, en breve
 
-**Fabric:** arquitectura medallón, notebooks, Dataflow Gen2, data pipelines,
-ingesta incremental, modelo semántico.
-**SQL:** consultas avanzadas, vistas, procedimientos almacenados, parametrización.
-**Modelado:** modelo dimensional en estrella, DAX, optimización de modelos.
+- Responsable de economía y finanzas en tres plantas industriales, la mayor con 400 trabajadores; cierre mensual consolidado en 4 días.
+- Reconstruí el sistema de costes del grupo (Delphi + SQL Server) estudiando por dentro las tablas del ERP, y diseñé SISPROD, un sistema de control diario de producción premiado por innovación.
+- Fundador y gerente de una fábrica de alimentos con 20 trabajadores.
 
----
+## Herramientas
 
-## 📂 Proyectos destacados
+SQL (SQL Server, PostgreSQL) · Power BI (DAX, Power Query) · Microsoft Fabric · Excel · Git y GitHub · IA aplicada a datos (MCP)
 
-### ⛽ Precios de carburantes en España — pipeline en Microsoft Fabric
-Solución completa en producción con arquitectura medallón: ingesta
-histórica e incremental automatizada, modelado dimensional, notebook de
-testing y modelo semántico optimizado. Datos públicos actualizados
-periódicamente.
-🔗 [Ver repositorio](https://github.com/Diosvely/Gasolineras_Espa-a)   
+## Formación y certificaciones
 
-### 📊 Sistema de análisis financiero — Excel, Power Pivot y DAX
-Modelo en estrella con clasificación automática de movimientos, KPIs con
-semáforos, acumulados YTD, automatización en VBA y cuadro de desviaciones
-plan vs. real en DAX.
-🔗 [Ver repositorio](https://github.com/Diosvely/Finanzas-Personales-50-30-20)
+- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+- Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
+- Licenciado en Economía, título homologado en España
 
----
+## Contacto
 
-## 📫 Contacto
+[LinkedIn](https://www.linkedin.com/in/diosvelyperezarteaga) · [YouTube](https://www.youtube.com/@DiosvelyPerez)
 
-📩 diosvely87@gmail.com
-🔗 [LinkedIn](https://www.linkedin.com/in/diosvelyperezarteaga)
+Busco un puesto de Controller, Analista Financiero o Control de Gestión en Tenerife o en remoto. Si buscas este perfil, hablemos.
