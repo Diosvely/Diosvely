@@ -27,7 +27,7 @@ ERP de práctica para la contabilidad española, construido con las reglas de co
 
 Solución de extremo a extremo con la que preparé la certificación **DP-600**: capas Bronze → Silver → Gold en Lakehouses de Fabric, modelo en estrella en Direct Lake e informe de cuatro páginas (resumen, evolución temporal, comparativa geográfica con Canarias, y marcas y combustibles).
 
-💻 [Repositorio](https://github.com/Diosvely/Gasolineras_Espa-a)
+💻 [Repositorio](https://github.com/Diosvely/Combustible-Spain-Fabric)
 
 ### AppEmpleo: un proceso diario automatizado de principio a fin
 
